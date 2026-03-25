@@ -1,0 +1,10 @@
+:root {
+    --logo-orange: #f37321;
+    --logo-blue: #38b6ff;
+    --logo-red: #d31e27;
+    --primary-dark: #231f20;
+}
+
+* { font-family: 'Outfit', sans-serif !important; }
+
+body { background: #fff; overflow-x: hidden; margin: 0; }
